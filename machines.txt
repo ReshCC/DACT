@@ -1,0 +1,10 @@
+0, F1
+1, Aligner
+2, LLA
+3, LLB
+4, Blade1
+5, Blade2
+6, CHA
+7, CHB
+8, CHC
+9, CHD
